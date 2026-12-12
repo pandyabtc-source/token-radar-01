@@ -1,9 +1,13 @@
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/pandyabtc-source/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/pandyabtc-source/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 # Token Radar — token-radar-01
 
-A token launch radar for make.fun's **"Build the best token launch radar"** bounty
-(slug `token-radar-01`). It reads a sealed DefiLlama snapshot of 758 protocols and
-ranks every genuine pre-token protocol by an implied launch value, with a concrete
-farm plan for each one.
+A token launch radar built for make.fun's **"Build the best token launch radar"** bounty
+(slug `token-radar-01`): https://make.fun/bounty/token-radar-01
+It reads a sealed DefiLlama snapshot of 758 protocols and ranks every genuine
+pre-token protocol by an implied launch value, with a concrete farm plan for each one.
 
 ## What it does
 
@@ -52,7 +56,8 @@ MAKEFUN_OUTPUT_DIR=out node main.ts --input <path-to-snapshot.json>
 
 This writes `out/board.json` (the ranked board), `out/data.js` (the dashboard's
 data), `out/dashboard/`, `out/screenshots/` and `out/dossier.json` (built with
-`vendor/makefun-board.ts`). Two runs produce byte-identical output.
+`vendor/makefun-board.ts`). Two runs produce byte-identical output, so the
+board is fully reproducible from the same snapshot.
 
 ## Layout
 
